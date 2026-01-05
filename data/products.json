@@ -1,0 +1,57 @@
+[
+  {
+    "id": "p1",
+    "name": "Luminous Silk Hydrating Primer",
+    "brand": "GlowChemistry",
+    "type": "Primer",
+    "skin_type": ["Dry", "Normal"],
+    "ingredients": ["Glycerin", "Hyaluronic Acid", "Niacinamide", "Dimethicone"],
+    "description": "A lightweight, water-based primer that blurs imperfections while delivering a surge of moisture. Silicones provided a smooth base for makeup, while Niacinamide brightens over time.",
+    "usage": "Apply a pea-sized amount to clean skin before foundation.",
+    "price": "$42.00"
+  },
+  {
+    "id": "p2",
+    "name": "Retinol Renewal Night Cream",
+    "brand": "DermaScience",
+    "type": "Moisturizer",
+    "skin_type": ["Oily", "Combination", "Aging"],
+    "ingredients": ["Retinol 0.3%", "Peptides", "Ceramides", "Squalane"],
+    "description": "An advanced night cream targeting fine lines and texture. Encapsulated retinol ensures minimal irritation, supported by barrier-restoring ceramides.",
+    "usage": "Use only at night. Apply to face and neck. Always use SPF the next morning.",
+    "price": "$58.00"
+  },
+  {
+    "id": "p3",
+    "name": "Salicylic Acid Pore Cleanser",
+    "brand": "ClearPath",
+    "type": "Cleanser",
+    "skin_type": ["Oily", "Acne-Prone"],
+    "ingredients": ["Salicylic Acid 2%", "Tea Tree Oil", "Aloe Vera"],
+    "description": "A gel cleanser designed to decongest pores and reduce excess oil. Salicylic acid exfoliates deep within the pore lining.",
+    "usage": "Massage onto damp skin for 60 seconds. Rinse thoroughly. Use AM and PM.",
+    "price": "$24.00"
+  },
+  {
+    "id": "p4",
+    "name": "Barrier Support Serum",
+    "brand": "PureBasics",
+    "type": "Serum",
+    "skin_type": ["Sensitive", "Dry", "All"],
+    "ingredients": ["Centella Asiatica", "Panthenol (Vitamin B5)", "Madecassoside"],
+    "description": "A soothing serum specifically formulated to repair a compromised skin barrier and reduce redness.",
+    "usage": "Apply 2-3 drops after toning and before moisturizing.",
+    "price": "$35.00"
+  },
+  {
+    "id": "p5",
+    "name": "Invisible Shield SPF 50",
+    "brand": "SunGuard",
+    "type": "Sunscreen",
+    "skin_type": ["All"],
+    "ingredients": ["Avobenzone", "Homosalate", "Vitamin E"],
+    "description": "A completely clear chemical sunscreen that leaves no white cast. Enriched with antioxidants to fight environmental stressors.",
+    "usage": "Apply liberally 15 minutes before sun exposure. Reapply every 2 hours.",
+    "price": "$28.00"
+  }
+]
